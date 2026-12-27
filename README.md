@@ -2,7 +2,7 @@
 
 # Hi, I'm Rithik 👋
 
-Just a simple vibe coder, nothing big.
+👨‍💻✨ classic vibe coder
 
 ## 🚀 My Projects
 - [Ritxx Entertainment Universe](https://ritxx-entertainment-universe.ichigokurosaki8398.workers.dev/)
