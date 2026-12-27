@@ -1,4 +1,4 @@
-# Hi, I'm Rithik 👋
+ <img src="side.png" align="right" width="250" alt="Profile side art" />                                                                                                                                                                                                                                                                                                                                                                       # Hi, I'm Rithik 👋
 just a simple vibe coder nothing big 
 
 ## 🚀 My Projects
