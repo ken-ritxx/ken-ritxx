@@ -1,5 +1,8 @@
-<img src="side.jpg" align="right" width="250" alt="Reze fan art" />                                                                                                                                                                                                                                                                                                                                                                    # Hi, I'm Rithik 👋
-just a simple vibe coder nothing big 
+<img src="images.jpg" align="right" width="250" alt="Reze fan art" />
+
+# Hi, I'm Rithik 👋
+
+Just a simple vibe coder, nothing big.
 
 ## 🚀 My Projects
 - [Ritxx Entertainment Universe](https://ritxx-entertainment-universe.ichigokurosaki8398.workers.dev/)
